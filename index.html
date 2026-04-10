@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Mayank</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand">Mayank<span>.</span></a>
+      <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">
+        <span class="theme-icon">🌙</span>
+        <span class="theme-label">Dark</span>
+      </button>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav class="site-nav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal" style="--delay: 0.1s;">
+          <p class="eyebrow">Full-stack developer</p>
+          <h1>Hi, I'm Mayank. I build modern websites and digital experiences.</h1>
+          <p>I'm passionate about crafting responsive interfaces, intuitive interactions, and clean code for memorable projects.</p>
+          <div class="hero-actions">
+            <a href="#projects" class="btn btn-primary">View Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-image reveal" style="--delay: 0.2s;">
+          <div class="hero-card">
+            <p>Available for freelance , jobs and collaboration.</p>
+            <div class="stats-grid">
+              <div><strong>5+</strong><span>Projects</span></div>
+              <div><strong>4.9</strong><span>Client Rating</span></div>
+              <div><strong>2</strong><span>Years Experience</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container section-head reveal" style="--delay: 0.15s;">
+        <span>About Me</span>
+        <h2>Designing elegant digital products with a focus on performance and accessibility.</h2>
+      </div>
+      <div class="container about-grid reveal" style="--delay: 0.2s;">
+        <div class="about-text">
+          <p>I specialize in building polished web experiences using HTML, CSS,JavaScript , React , Nodejs and MongoDB. I enjoy turning ideas into functional products and collaborating with clients to bring their vision to life.</p>
+          <p>My work emphasizes responsive layouts, fast interactions, and maintainable code. I also enjoy exploring animation, API integration, and progressive enhancement.</p>
+          <a href="#contact" class="btn btn-primary">Let's work together</a>
+        </div>
+        <div class="about-cards">
+          <article class="info-card">
+            <h3>Experience</h3>
+            <p>3 years building websites and custom frontend solutions for startups and small businesses.</p>
+          </article>
+          <article class="info-card">
+            <h3>Tools</h3>
+            <p>HTML , CSS , javaScriptReact, React , Node.js,MongoDB, Git, and API-driven applications.</p>
+          </article>
+          <article class="info-card">
+            <h3>Approach</h3>
+            <p>Clean structure, accessible interactions, and lightweight performance across all devices.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects-section">
+      <div class="container section-head reveal" style="--delay: 0.15s;">
+        <span>Featured Work</span>
+        <h2>Projects that showcase thoughtful design and strong frontend development.</h2>
+      </div>
+      <div class="container projects-grid reveal" style="--delay: 0.2s;">
+        <article class="project-card">
+          <div class="project-meta">Web App</div>
+          <h3>Creative Studio Landing Page</h3>
+          <p>A responsive landing page with engaging animations, custom layouts, and accessible mobile navigation.</p>
+          <a href="https://github.com/yourusername/project1" class="project-link" target="_blank">View on GitHub</a>
+        </article>
+        <article class="project-card">
+          <div class="project-meta">Calculator</div>
+          <h3>Modern Calculator App</h3>
+          <p>A sleek and functional calculator application built with HTML, css ,Javascript</p>
+          <a href="https://github.com/mayankm715/Calculator" class="project-link" target="_blank">View on GitHub</a>
+        </article>
+        <article class="project-card">
+          <div class="project-meta">Portfolio</div>
+          <h3>Personal Portfolio Website</h3>
+          <p>A polished portfolio site with project highlights, skill summaries, and easy contact access.</p>
+          <a href="https://localhost:3000" class="project-link" target="_blank">Live Demo</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="payment" class="section payment-section">
+      <div class="container section-head reveal" style="--delay: 0.15s;">
+        <span>UPI Payment</span>
+        <h2>Send payments directly using UPI on mobile or desktop.</h2>
+      </div>
+      <div class="container payment-grid reveal" style="--delay: 0.2s;">
+        <article class="upi-card">
+          <div class="upi-info">
+<p>Use your UPI app to scan the QR code or tap the button to pay or Pay by Card.</p>
+            <label for="upi-amount">Amount (₹)</label>
+            <input type="number" id="upi-amount" class="upi-input" placeholder="Enter amount" min="1" step="0.01">
+            <label for="upi-note">Note (optional)</label>
+            <input type="text" id="upi-note" class="upi-input" placeholder="Project support, deposit, etc.">
+            <button id="paytm-pay-button" class="btn btn-primary">Pay via Card</button>
+            <p id="upi-feedback" class="form-feedback"></p>
+          </div>
+          <div class="upi-qr">
+            <div class="upi-qr-label">Scan this QR code with your UPI app</div>
+            <img id="upi-qr-image" src="qr.jpg" alt="UPI payment QR code">
+            <div class="upi-details">Paytm ID: <strong>paytm.8445569071</strong></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Paytm Card Payment Modal -->
+    <div id="card-payment-modal" class="modal-overlay">
+      <div class="modal-container">
+        <button id="close-modal" class="modal-close" aria-label="Close modal">&times;</button>
+        <h3>Pay via Paytm Card</h3>
+        <p>Secure card payment. Funds go to paytm.8445569071</p>
+        <form id="card-payment-form">
+          <input type="hidden" id="payment-amount" name="amount">
+          <input type="hidden" id="payment-note" name="note">
+          
+          <div class="form-group">
+            <label for="card-number">Card Number</label>
+            <input type="text" id="card-number" name="cardNumber" placeholder="1234 5678 9012 3456" maxlength="19" required>
+          </div>
+          
+          <div class="card-details-row">
+            <div class="form-group">
+              <label for="expiry">Expiry (MM/YY)</label>
+              <input type="text" id="expiry" name="expiry" placeholder="12/25" maxlength="5" required>
+            </div>
+            <div class="form-group">
+              <label for="cvv">CVV</label>
+              <input type="text" id="cvv" name="cvv" placeholder="123" maxlength="4" required>
+            </div>
+          </div>
+          
+          <div class="form-group">
+            <label for="cardholder-name">Cardholder Name</label>
+            <input type="text" id="cardholder-name" name="cardholderName" placeholder="JOHN DOE" required>
+          </div>
+          
+          <div class="payment-amount-display">
+            Total: ₹<span id="modal-amount-display">500</span>
+          </div>
+          
+          <button type="submit" class="btn btn-primary full-width">Pay Now</button>
+        </form>
+        <div id="modal-feedback" class="form-feedback"></div>
+      </div>
+    </div>
+
+    <section id="skills" class="section skills-section">
+      <div class="container section-head reveal" style="--delay: 0.15s;">
+        <span>Technical Skills</span>
+        <h2>Tools and technologies I use frequently.</h2>
+      </div>
+      <div class="container skills-grid reveal" style="--delay: 0.2s;">
+        <div class="skill-card"><h3>HTML</h3><p>Semantic markup for accessible, search-friendly content.</p></div>
+        <div class="skill-card"><h3>CSS</h3><p>Responsive styling, layout systems, animations, and design systems.</p></div>
+        <div class="skill-card"><h3>JavaScript</h3><p>Interaction logic, DOM updates, APIs, and performance-focused scripting.</p></div>
+        <div class="skill-card"><h3>React</h3><p>Component-based UI development with reusable patterns.</p></div>
+        <div class="skill-card"><h3>MongoDB</h3><p>Database management and querying.</p></div>
+        <div class="skill-card"><h3>Node.js</h3><p>backened development with stability and performance. </p></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container section-head reveal" style="--delay: 0.15s;">
+        <span>Say Hello</span>
+        <h2>Ready to build your next project? Send a message and let's talk.</h2>
+      </div>
+      <div class="container contact-grid reveal" style="--delay: 0.2s;">
+        <div class="contact-info">
+          <h3>Let's connect</h3>
+          <p>Send a brief note with your project details and I’ll get back to you soon.</p>
+          <ul>
+            <li><strong>Email:</strong> mishramanu838@gmail.com</li>
+            <li><strong>Location:</strong> Remote / Worldwide</li>
+          </ul>
+        </div>
+        <form id="contact-form" class="contact-form">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Your name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Tell me about your project" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="form-feedback" class="form-feedback"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner reveal" style="--delay: 0.15s;">
+      <p>© 2026 Mayank. Built with HTML, CSS, and JavaScript.</p>
+      <!-- <p>Designed for responsive experiences across all devices.</p> -->
+    </div>
+  </footer>
+
+  <script src="index.js"></script>
+</body>
+</html>
+
+
+
+
